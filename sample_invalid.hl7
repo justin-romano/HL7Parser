@@ -1,0 +1,4 @@
+BAD|^~\&|This is not a valid MSH segment
+PID|||12345||DOE^JOHN^^||19800101|M
+INV|Invalid segment type|This segment has an invalid 3-letter code
+OBR|1|ORDER123|||Test
